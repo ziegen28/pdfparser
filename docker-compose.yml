@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  fastapi:
+    build: .
+    container_name: resume-parser
+    ports:
+      - "9000:8002"
+    restart: always
